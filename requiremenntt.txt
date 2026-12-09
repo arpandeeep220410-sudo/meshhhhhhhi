@@ -1,0 +1,13 @@
+# ---- Telegram bot framework (async, v3) ----
+aiogram>=3.7.0
+
+# ---- HTTP clients ----
+aiohttp>=3.9.0
+requests>=2.31.0
+curl_cffi>=0.6.2
+
+# ---- Crypto (OTPLESS AES-GCM + Meesho RSA) ----
+cryptography>=42.0.0
+
+# ---- Fast JSON (optional but recommended) ----
+orjson>=3.9.0
